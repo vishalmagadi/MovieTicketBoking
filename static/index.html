@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineBook — Movie Tickets</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand" onclick="showView('movies')">CineBook</div>
+    <nav>
+      <button class="nav-btn" onclick="showView('movies')">Movies</button>
+      <button class="nav-btn" onclick="showView('bookings')">My Bookings</button>
+    </nav>
+    <div id="auth-slot"></div>
+  </header>
+
+  <main>
+    <section id="view-movies" class="view">
+      <p class="eyebrow">Now showing</p>
+      <h1>Pick a film, choose a seat.</h1>
+      <div id="movie-grid" class="grid"></div>
+    </section>
+
+    <section id="view-movie" class="view hidden"></section>
+    <section id="view-seats" class="view hidden"></section>
+    <section id="view-bookings" class="view hidden">
+      <p class="eyebrow">Account</p>
+      <h1>Your bookings</h1>
+      <div id="booking-list"></div>
+    </section>
+  </main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-card" id="modal-card"></div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
